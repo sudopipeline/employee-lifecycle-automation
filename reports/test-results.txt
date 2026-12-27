@@ -1,0 +1,26 @@
+test_remove_group_request (test_identity_providers.TestGoogleWorkspaceProvider.test_remove_group_request) ... ok
+test_signout_request (test_identity_providers.TestGoogleWorkspaceProvider.test_signout_request) ... ok
+test_suspend_request (test_identity_providers.TestGoogleWorkspaceProvider.test_suspend_request) ... ok
+test_assign_group (test_identity_providers.TestLocalProvider.test_assign_group) ... ok
+test_create_user (test_identity_providers.TestLocalProvider.test_create_user) ... ok
+test_duplicate_membership (test_identity_providers.TestLocalProvider.test_duplicate_membership) ... ok
+test_duplicate_user (test_identity_providers.TestLocalProvider.test_duplicate_user) ... ok
+test_remove_group (test_identity_providers.TestLocalProvider.test_remove_group) ... ok
+test_revoke_sessions (test_identity_providers.TestLocalProvider.test_revoke_sessions) ... ok
+test_suspend_user (test_identity_providers.TestLocalProvider.test_suspend_user) ... ok
+test_duplicate_request (test_lifecycle.LifecycleTests.test_duplicate_request) ... ok
+test_hardware_pending (test_lifecycle.LifecycleTests.test_hardware_pending) ... ok
+test_joiner (test_lifecycle.LifecycleTests.test_joiner) ... ok
+test_leaver (test_lifecycle.LifecycleTests.test_leaver) ... ok
+test_mover (test_lifecycle.LifecycleTests.test_mover) ... ok
+test_pending_approval (test_lifecycle.LifecycleTests.test_pending_approval) ... ok
+test_residual_permissions (test_lifecycle.LifecycleTests.test_residual_permissions) ... ok
+test_self_approval (test_lifecycle.LifecycleTests.test_self_approval) ... ok
+test_session_revocation (test_lifecycle.LifecycleTests.test_session_revocation) ... ok
+test_unknown_employee (test_lifecycle.LifecycleTests.test_unknown_employee) ... ok
+test_unknown_role (test_lifecycle.LifecycleTests.test_unknown_role) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.003s
+
+OK
