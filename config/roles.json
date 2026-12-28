@@ -1,0 +1,27 @@
+{
+  "engineer": {
+    "department": "Engineering",
+    "groups": ["all-employees", "engineering"],
+    "applications": ["workspace", "slack", "github"]
+  },
+  "finance_analyst": {
+    "department": "Finance",
+    "groups": ["all-employees", "finance"],
+    "applications": ["workspace", "slack", "accounting"]
+  },
+  "operations_specialist": {
+    "department": "Operations",
+    "groups": ["all-employees", "operations"],
+    "applications": ["workspace", "slack", "operations-portal"]
+  },
+  "it_support": {
+    "department": "IT",
+    "groups": ["all-employees", "it-support"],
+    "applications": ["workspace", "slack", "glpi", "endpoint-console"]
+  },
+  "hr_specialist": {
+    "department": "HR",
+    "groups": ["all-employees", "human-resources"],
+    "applications": ["workspace", "slack", "hris"]
+  }
+}

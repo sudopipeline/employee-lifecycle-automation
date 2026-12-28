@@ -1,0 +1,6 @@
+employee_id,first_name,last_name,email,department,role,manager_id
+EMP001,Alex,Morgan,alex.morgan@example.com,Engineering,engineer,MGR001
+EMP002,Jordan,Lee,jordan.lee@example.com,Finance,finance_analyst,MGR002
+EMP003,Taylor,Reed,taylor.reed@example.com,Operations,operations_specialist,MGR003
+EMP004,Casey,Blake,casey.blake@example.com,IT,it_support,MGR004
+EMP005,Sam,Ellis,sam.ellis@example.com,HR,hr_specialist,MGR005

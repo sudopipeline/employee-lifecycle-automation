@@ -1,0 +1,10 @@
+request_id,employee_id,action,target_role,requested_by,approved_by,approval_status
+REQ001,EMP001,joiner,engineer,HR001,MGR001,approved
+REQ002,EMP002,joiner,finance_analyst,HR001,MGR002,approved
+REQ003,EMP003,joiner,operations_specialist,HR001,MGR003,approved
+REQ004,EMP004,joiner,it_support,HR001,MGR004,approved
+REQ005,EMP005,joiner,hr_specialist,HR001,MGR005,approved
+REQ006,EMP001,mover,it_support,HR001,MGR004,approved
+REQ007,EMP002,leaver,,HR001,MGR002,approved
+REQ008,EMP003,mover,it_support,HR001,,pending
+REQ009,EMP004,leaver,,HR001,HR001,approved

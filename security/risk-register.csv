@@ -1,0 +1,17 @@
+
+Risk_ID,Category,Risk,Likelihood,Impact,Severity,Mitigation,Status
+R001,Authentication,Unauthorized API access,Medium,High,High,Bearer token validation and authentication testing,Verification required
+R002,Authorization,Unauthorized employee provisioning,Medium,High,High,Approval validation and role restrictions,Verification required
+R003,Authorization,Employee self-approval,Medium,High,High,Reject self-approved lifecycle requests,Verification required
+R004,Identity,Residual permissions after department transfer,Medium,High,High,Remove obsolete permissions and verify resulting access,Verification required
+R005,Identity,Residual application access after offboarding,Medium,High,High,Revoke entitlements and verify offboarding state,Verification required
+R006,Session Management,Active sessions after identity suspension,Medium,High,High,Simulated session revocation and verification,Simulated control
+R007,Secrets,Credentials exposed through Git history,Medium,High,High,Secret scanning and credential rotation,Verification required
+R008,Dependencies,Vulnerable Python dependencies,Medium,High,High,Dependency auditing and controlled updates,Verification required
+R009,Asset Management,Unreturned employee hardware,Medium,High,High,Track hardware recovery and outstanding obligations,Simulated control
+R010,Data Protection,Improper employee data retention,Medium,High,High,Formal retention and deletion procedures,Outside laboratory scope
+R011,Availability,Excessive REST API requests,Medium,Medium,Medium,Rate limiting and monitoring,Recommended
+R012,Integrity,Duplicate lifecycle request execution,Medium,Medium,Medium,Idempotency controls,Verification required
+R013,Audit,Unauthorized modification of audit records,Medium,High,High,Restricted access and immutable storage,Recommended
+R014,Infrastructure,Incorrect system time affecting TLS and logs,Medium,Medium,Medium,NTP synchronization and clock monitoring,Verification required
+R015,Publication,Sensitive information exposed in screenshots,Medium,High,High,Manual screenshot review and sanitization,Verification required

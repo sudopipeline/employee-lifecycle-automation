@@ -29,6 +29,9 @@ token.json
 id_ed25519*
 id_rsa*
 
+# Local audit records
+reports/sample-audit.jsonl
+
 # Private records and exports
 private/
 exports/
