@@ -1,0 +1,69 @@
+# Python environments and caches
+.venv/
+.venv.security/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Runtime state and logs
+runtime/
+*.log
+*.pid
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+credentials.json
+client_secret*.json
+service-account*.json
+token.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_ed25519*
+id_rsa*
+
+# Private records and exports
+private/
+exports/
+
+# Databases and backups
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+*.sql.gz
+*.bak
+*.backup
+*.dump
+
+# Virtual machine artifacts
+*.iso
+*.qcow2
+*.vmdk
+*.vdi
+*.vhdx
+*.utm/
+*.vmwarevm/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local IDE configuration
+.vscode/
+.idea/
+
+# Private evidence
+evidence/private/
